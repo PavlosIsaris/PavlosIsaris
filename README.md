@@ -29,6 +29,11 @@ dementia ([Dianoia](https://dianoia.scify.org/)), and a blockchain marketplace f
 Fetched automatically from [paulisaris.dev](https://paulisaris.dev/), because I'd forget to update this by hand.
 
 <!-- BLOG-POST-LIST:START -->
+- [Your AI Agent Lives in the Terminal. Make It a Good One.](https://paulisaris.dev/your-ai-agent-lives-in-the-terminal-make-it-a-good-one/)
+- [GitHub Security Configurations for Public and Private Repositories &lpar;and Why Dependabot Made Me Do It&rpar;](https://paulisaris.dev/github-security-configurations-for-public-and-private-repositories/)
+- [Serving Large Private Files from Laravel](https://paulisaris.dev/serving-large-private-files-from-laravel/)
+- [Mastering Code Quality in Laravel: Pint with Git Hooks and Docker](https://paulisaris.dev/mastering-code-quality-in-laravel-pint-with-git-hooks-and-docker/)
+- [Make Windows Terminal Awesome with ZSH and Oh My ZSH!](https://paulisaris.dev/make-windows-terminal-awesome-with-zsh-and-oh-my-zsh/)
 <!-- BLOG-POST-LIST:END -->
 
 More on [dev.to](https://dev.to/pavlosisaris).
