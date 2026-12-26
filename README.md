@@ -1,7 +1,7 @@
 ## Hi, I'm Paul 👋
 
 Head of Engineering at [SciFY](https://scify.org/en), a Greek non-profit that builds open-source software for people
-with disabilities, older adults, researchers and citizens. I still write code every week. I blog at
+with disabilities, older adults, researchers and citizens. Product-minded engineer: I turn user needs into specs, code and releases. I blog at
 [paulisaris.dev](https://paulisaris.dev/) and [dev.to](https://dev.to/pavlosisaris).
 
 ### Projects
