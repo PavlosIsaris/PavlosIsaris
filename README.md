@@ -5,6 +5,10 @@ people who usually get left out: people with disabilities, older adults, researc
 
 These days I review more code than I write, but I still write plenty: web platforms, APIs, data pipelines, AI-powered products, and the CI and monitoring that keep all of them alive. Ask me about software design, engineering, accessibility, and open source!
 
+I also write about engineering practice, AI agents, and the occasional fight with Dependabot on
+[paulisaris.dev](https://paulisaris.dev/) and [dev.to](https://dev.to/pavlosisaris). The newest posts are
+[further down](#latest-posts).
+
 ### What I'm building
 
 | 📦 Project | ℹ️ What it does | 📜 Language | ⭐ Stars | 📥 Downloads |
