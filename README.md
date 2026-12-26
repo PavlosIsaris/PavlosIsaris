@@ -38,24 +38,22 @@ Fetched automatically from [paulisaris.dev](https://paulisaris.dev/), because I'
 
 More on [dev.to](https://dev.to/pavlosisaris).
 
-### My toolbox
+### How I work these days
 
-<p>
-  <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white">
-  <img alt="Laravel" src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Vue.js" src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-  <img alt="AWS Lambda" src="https://img.shields.io/badge/-AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-  <img alt="Ansible" src="https://img.shields.io/badge/-Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white">
-  <img alt="Playwright" src="https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-</p>
+I've been writing PHP, Python and TypeScript for over a decade (Laravel, Vue, React, PostgreSQL, AWS, the usual
+suspects). These days the code is the easy part. Here's where my time actually goes:
+
+- **Turning fuzzy ideas into clear requirements.** Specs that a human or an AI agent can build from without guessing.
+  [laravel-health-endpoint](https://github.com/scify/laravel-health-endpoint) started as a written spec, not as code.
+- **Writing the test scenarios first.** Behaviour tests and real-browser checks against live apps, because "it returns
+  200" and "it works" are not the same thing.
+- **Automating everything I do twice.** Shared CI and security workflows for all our repos
+  ([scify/.github](https://github.com/scify/.github)), plus deploy and monitoring automation.
+- **Building the harness around AI coding agents.** Skills, `AGENTS.md` files and guardrails, so the agents follow our
+  standards instead of inventing new ones. I wrote about it:
+  [Your AI Agent Lives in the Terminal. Make It a Good One.](https://paulisaris.dev/your-ai-agent-lives-in-the-terminal-make-it-a-good-one/)
+
+My job title says Head of Engineering. My terminal history says I mostly negotiate with agents.
 
 ### When I'm not coding
 
